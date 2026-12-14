@@ -1,4 +1,4 @@
-FROM ruby:3.4.4
+FROM ruby:3.4.13
 ENV LANG=ja_JP.UTF-8
 RUN mkdir /app
 WORKDIR /app
